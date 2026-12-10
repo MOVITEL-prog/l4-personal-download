@@ -89,7 +89,7 @@
   .phone { flex: none; width: clamp(150px, 26vw, 290px); aspect-ratio: 9 / 20; border-radius: clamp(26px, 4vw, 42px); padding: clamp(5px, .8vw, 9px); background: linear-gradient(150deg, rgba(255,255,255,.18), rgba(255,255,255,.04)); border: 1px solid rgba(255,255,255,.14); box-shadow: 0 50px 120px -40px rgba(0,0,0,.85); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
   .phone.side { margin-top: clamp(30px, 6vw, 70px); }
   .phone .scr { width: 100%; height: 100%; border-radius: clamp(21px, 3.3vw, 34px); overflow: hidden; background: #000; position: relative; }
-  .phone img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+  .phone img { width: 100%; height: auto; display: block; margin-top: -9.4%; }
   @media (max-width: 560px) { .phone.side:first-child { display: none; } .phone { width: 44vw; } }
   .mock { padding: 12% 7% 6%; display: flex; flex-direction: column; gap: 6%; height: 100%; font-size: clamp(7.5px, 1.05vw, 12px); }
   .mock .h { font-weight: 650; font-size: 1.35em; }
@@ -278,45 +278,17 @@
   <div class="glow">
     <div class="stage wrap" id="stage">
       <div class="phones" id="phones">
-        <div class="phone side" aria-hidden="true">
-          <div class="scr mock">
-            <div class="h">O teu plano</div>
-            <div class="s">12.ª classe · deitar 23:30</div>
-            <div>
-              <div class="prow"><b>Sono</b><span>23:30 → <span class="up">22:30</span></span></div>
-              <div class="prow"><b>Água</b><span>2 L por dia</span></div>
-              <div class="prow"><b>Estudo</b><span>45 min · 16:30</span></div>
-              <div class="prow"><b>Exames</b><span>0 → <span class="up">3</span></span></div>
-            </div>
-            <div class="s">Revemos juntos no domingo.</div>
-            <div class="qcard">
-              <div class="s">Desde que começaste · há 12 dias</div>
-              <div class="prow" style="border:0;padding:.3em 0"><b>Deitar</b><span>23:40 → <span class="up">23:05</span></span></div>
-              <div class="prow" style="border:0;padding:.3em 0"><b>Água</b><span>0,8 → <span class="up">1,7 L</span></span></div>
-            </div>
-          </div>
+        <div class="phone side">
+          <div class="scr"><img src="shot-estudo.png" alt="Ecrã Estudo: contagem para o próximo exame e as disciplinas com as datas e a média" width="1080" height="2400" loading="lazy"></div>
         </div>
         <div class="phone">
-          <div class="scr"><img src="shot-tutor.png" alt="O tutor da L4 Personal a explicar química passo a passo, com as fórmulas bem escritas" width="1080" height="2400"></div>
+          <div class="scr"><img src="shot-teste.png" alt="Teste interactivo do tutor: a resposta certa a verde, a errada a vermelho e a explicação" width="1080" height="2400"></div>
         </div>
-        <div class="phone side" aria-hidden="true">
-          <div class="scr mock">
-            <div class="h">Química · Δn</div>
-            <div class="qcard">
-              <div class="s">Pergunta 3 de 5</div>
-              <div class="qbar"><i></i></div>
-              <div>Qual é o Δn de N₂ + 3H₂ → 2NH₃?</div>
-              <div class="qopt no"><em>✕</em>+2</div>
-              <div class="qopt ok"><em>✓</em>−2</div>
-              <div class="qopt"><em>C</em>0</div>
-              <div class="qopt"><em>D</em>+4</div>
-              <div class="qopt" style="background:#1d1d21;display:block;color:#bbb"><b style="color:#34c759">Certo!</b> Produtos 2, reagentes 1 + 3 = 4. Δn = 2 − 4 = −2.</div>
-            </div>
-            <div class="qcard" style="text-align:center"><div class="s">No fim</div><div style="font-size:2.6em;font-weight:650;color:#34c759">4 de 5</div><div class="s">Rever erros · Outro teste</div></div>
-          </div>
+        <div class="phone side">
+          <div class="scr"><img src="shot-inicio.png" alt="Ecrã Início: horas de estudo da semana num gráfico, tarefas de hoje, água e a próxima tarefa" width="1080" height="2400" loading="lazy"></div>
         </div>
       </div>
-      <p class="caption">Ecrãs reais da app. O plano e o teste mudam para cada aluno.</p>
+      <p class="caption">Ecrãs reais da app, num telemóvel de um aluno da 12.ª classe.</p>
     </div>
 
     <div class="marquee" aria-label="Matérias">
